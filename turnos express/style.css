@@ -1,0 +1,134 @@
+/* Configuración General */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background-color: #1a202c;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-bottom: 20px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+/* Calendario */
+#calendar {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Ventana Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.modal-content {
+  background-color: white;
+  margin: 10% auto;
+  padding: 25px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 400px;
+  text-align: left;
+}
+
+.fecha-destacada {
+  font-weight: bold;
+  color: #2d3748;
+  background: #edf2f7;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 20px 0;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+/* Botones */
+.botones {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+button {
+  padding: 15px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-confirmar {
+  background-color: #25d366;
+  color: white;
+}
+
+.btn-cancelar {
+  background-color: #e5e7eb;
+  color: #4b5563;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+/* ... lo que ya tenías antes ... */
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Asegura que el modal sea visible y esté al frente */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 99999 !important; /* Un número bien alto */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  overflow: auto;
+}
+
+.modal-content {
+  background-color: #fff;
+  margin: 10% auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 12px;
+  position: relative;
+  z-index: 100000 !important;
+}
+
+/* Esto es para que el calendario no bloquee los clics */
+#calendar {
+  position: relative;
+  z-index: 1;
+}
